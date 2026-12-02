@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dr. Budget</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main class="app-shell">
+    <header class="app-header">
+        <h1>Dr. Budget</h1>
+        <p>Student-friendly budgeting chatbot</p>
+    </header>
+
+    <section id="chatArea" class="chat-area">
+        <div class="bubble bot">Hi! I am Dr. Budget. How can I help you today?</div>
+    </section>
+
+    <section class="chart-panel">
+        <h2>Spending Snapshot</h2>
+        <canvas id="financePieChart" height="180"></canvas>
+        <p id="chartHint" class="chart-hint">
+            Type things like "I gain RM20, spent RM10, save RM10".
+        </p>
+    </section>
+
+    <div id="typingIndicator" class="typing-indicator hidden">Dr. Budget is typing...</div>
+    <div id="errorArea" class="error-area hidden"></div>
+
+    <form id="chatForm" class="chat-form">
+        <input id="messageInput" type="text" placeholder="Type your message..." maxlength="300" autocomplete="off">
+        <button id="sendButton" type="submit">Send</button>
+    </form>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

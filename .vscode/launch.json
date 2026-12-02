@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Android: Assemble Debug (Gradle)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "cd \"${workspaceFolder}\\android\"; .\\gradlew.bat assembleDebug"
+    },
+    {
+      "name": "Android: Install Debug (Gradle)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "cd \"${workspaceFolder}\\android\"; .\\gradlew.bat installDebug"
+    }
+  ]
+}
